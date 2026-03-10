@@ -1,0 +1,1 @@
+// Firebase setup (reads from .env)

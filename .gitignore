@@ -1,0 +1,24 @@
+# Dependency directories
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Expo
+.expo/
+Frontend/.expo/
+
+# Environment variables
+.env
+Frontend/.env
+
+# Build outputs
+android/
+Frontend/android/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
