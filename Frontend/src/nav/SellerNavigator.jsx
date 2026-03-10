@@ -18,6 +18,7 @@ import PlanScreen from "../views/Screens/Seller/PlanScreen";
 import SellerWallet from "../components/Seller/Sidebar/Wallet";
 import HelpCenter from "../components/Seller/Sidebar/HelpCenter";
 import LiveChat from "../components/Seller/Sidebar/LiveChat";
+import SellerVerificationScreen from "../components/Seller/Verification/Verification";
 import { selectUser, setSubscriptionStatus } from "../store/slices/userSlice";
 import { FONTS } from "../components/Common/Fonts/FontConfig";
 import useResponsiveScale from "../hooks/useResponsiveScale";
@@ -46,7 +47,7 @@ const GenericPlaceholder = ({ name, onBack, onMenuPress, onProfilePress, scale, 
     </View>
 );
 
-const PLACEHOLDER_SCREENS = ["verification"];
+const PLACEHOLDER_SCREENS = [];
 
 /**
  * SellerNavigator — Handles the Seller mode flow.
@@ -184,6 +185,14 @@ export default function SellerNavigator({ onExit, onGoHome, onLogout }) {
                 <LiveChat
                     onMenuPress={() => setIsSidebarOpen(true)}
                     onProfilePress={() => handleNavigate("settings")}
+                />
+            )}
+
+            {screen === "verification" && (
+                <SellerVerificationScreen
+                    onMenuPress={() => setIsSidebarOpen(true)}
+                    onProfilePress={() => handleNavigate("settings")}
+                    onBack={goBack}
                 />
             )}
 
